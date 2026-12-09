@@ -25,8 +25,8 @@ npm install rendermj -g
 
 This package provides an interactive functions, `mathjax-preview`,
 which finds and renders the MathJax expression at point, and display
-the result in a preview window. You can also interactively select and
-preview specific math expressions.
+the result in a preview window. You can also manually select a region
+to render and preview math expressions.
 
 ![](images/mathjax-preview.png)
 
